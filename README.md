@@ -1,2 +1,17 @@
-# cafe-management-system
-Frontend Cafe Management System built using HTML, CSS, and JavaScript with features like menu display, add-to-cart, and dynamic price calculation.
+# Cafe Management System
+
+A responsive frontend web application built using HTML, CSS, and JavaScript.
+
+## Features
+- Menu display
+- Add to cart functionality
+- Dynamic price calculation
+- Responsive design
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## Author
+Rudra Narayan Sahoo
